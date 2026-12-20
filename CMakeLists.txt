@@ -1,13 +1,12 @@
 cmake_minimum_required(VERSION 3.14)
-project(sandbox)
+project(Sandbox)
 
 set(CMAKE_CXX_STANDARD 17)
 
 include(FetchContent)
 FetchContent_Declare(
     raylib
-    GIT_REPOSITORY https://github.com
-    GIT_TAG 5.5
+    URL https://github.com
 )
 FetchContent_MakeAvailable(raylib)
 
